@@ -68,7 +68,7 @@
     "simple-git-hooks": "^2.8.1",
     "size-limit": "^11.1.2",
     "typescript": "5.5.2",
-    "vitest": "^1.0.4"
+    "vitest": "^3.2.6"
   },
   "trustedDependencies": ["c-kzg"],
   "packageManager": "pnpm@9.1.0",
